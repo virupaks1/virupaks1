@@ -1,31 +1,41 @@
 # Tendulkar Virupakshi
 
-**Chemical & Energy Engineering | Electrochemistry | Hydrogen Technologies**
+**Hydrogen Technologies · Electrochemical Engineering · Life Cycle Assessment**
 
-M.Sc. candidate in Chemical and Energy Engineering at Otto von Guericke University Magdeburg, Germany. My work connects experimental electrochemistry with engineering analysis and scientific computing, with a particular interest in PEM water electrolysis and hydrogen production.
+M.Sc. candidate in Chemical and Energy Engineering at Otto von Guericke University Magdeburg, with industrial electrochemistry experience at hte GmbH and a mechanical engineering background. I combine experimental evaluation, process modelling and environmental assessment with scientific computing.
 
-[Engineering portfolio](https://virupaks1.github.io/) · [Public project repositories](https://github.com/virupaks1?tab=repositories)
+[Engineering portfolio](https://virupaks1.github.io/) · [LinkedIn](https://www.linkedin.com/in/v-tendulkar/)
 
-## Engineering focus
+## Technical focus
 
-- PEM water electrolysis: cell testing, assembly and performance evaluation
-- Electrochemical characterization: polarization curves, impedance spectroscopy (EIS), high-frequency resistance (HFR) and area-specific resistance (ASR)
-- Chemical reaction engineering, process fundamentals and experimental data interpretation
-- Python-based scientific analysis, visualization and reproducible reporting
-- Browser-based engineering tools and Git version control
+| Area | Expertise |
+|---|---|
+| Electrochemical engineering | PEM water electrolysis, EIS, polarization curves, HFR and ASR |
+| Process & energy engineering | Power-to-X, Aspen Plus, thermodynamics, process and energy analysis |
+| Sustainability | Life cycle assessment, openLCA, ecoinvent, ReCiPe, environmental product declarations |
+| Scientific computing | Python, MATLAB, R, engineering visualization and reproducible workflows |
+| Mechanical engineering | Mechanical systems, design engineering and experimental practice |
 
-## Selected work
+## Experience and education
 
-| Project | Focus |
-| --- | --- |
-| [Stirred-tank reactor kinetics](https://github.com/virupaks1/Determination-Of-Kinetic-Parameters-in-a-Discontinuously-Operating-Stirred-Tank-Reactor) | Chemical reaction engineering and kinetic parameter determination |
-| [Engineering portfolio](https://virupaks1.github.io/) | Engineering background, projects and an illustrative electrochemical calculation demo |
-| PEM electrolysis analysis workflows | Python and browser-based tools for analyzing electrochemical data; industrial work is not publicly shared |
+- **Master’s thesis student — hte GmbH:** PEM electrolysis performance evaluation and engineering data analysis.
+- **LCA Engineer — OVGU Magdeburg:** environmental assessment and modelling of energy pathways.
+- **Mechanical Engineering Intern — Manbrosys LLC; Suspension Engineer — Kreinto Racing Team.**
+- M.Sc. Chemical and Energy Engineering — Otto von Guericke University Magdeburg (ongoing).
+- B.Tech Mechanical Engineering — Koneru Lakshmaiah University.
+- EPD certification training — Carbon Figure Academy, supported by EPD Hub.
+
+## Selected engineering work
+
+- PEM electrolyser assembly and performance evaluation.
+- Life cycle assessment of hydrogen production and hydrogen-based steelmaking.
+- Process and sustainability modelling of Power-to-X pathways.
+- [Illustrative HFR / ASR and iR-correction calculator](https://virupaks1.github.io/#demo) — educational values only.
 
 ## Professional interests
 
-I am interested in early-career engineering and doctoral research opportunities in hydrogen technologies, electrochemical energy systems, water electrolysis and scientific data analysis.
+I’m interested in early-career engineering and doctoral research in hydrogen technologies, electrochemical energy systems, sustainable process engineering and scientific computing.
 
-**Technical tools:** Python · HTML/CSS/JavaScript · Git/GitHub · Scientific data visualization
+Confidential industrial work, experimental results and proprietary tools are not publicly shared.
 
-Confidential experimental results, internal documents and proprietary materials are intentionally excluded from this public profile.
+[Explore my engineering portfolio](https://virupaks1.github.io/) · [Connect on LinkedIn](https://www.linkedin.com/in/v-tendulkar/)
